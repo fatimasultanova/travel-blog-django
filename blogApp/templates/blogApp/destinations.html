@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Destinations | Travel Blog{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'blogApp/css/style.css' %}">
+{% endblock %}
+
+{% block content %}
+<h2>Destinations</h2>
+<div class="cards">
+    <article class="card">
+        <h3>Japan</h3>
+        <p><strong>Attraction:</strong> Fushimi Inari Shrine, Kyoto</p>
+        <p><strong>Travel season:</strong> March - May</p>
+    </article>
+
+    <article class="card">
+        <h3>Italy</h3>
+        <p><strong>Attraction:</strong> Amalfi Coast</p>
+        <p><strong>Travel season:</strong> May - September</p>
+    </article>
+
+    <article class="card">
+        <h3>Georgia</h3>
+        <p><strong>Attraction:</strong> Kazbegi mountains</p>
+        <p><strong>Travel season:</strong> June - September</p>
+    </article>
+</div>
+{% endblock %}

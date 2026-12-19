@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Travel Tips | Travel Blog{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'blogApp/css/style.css' %}">
+{% endblock %}
+
+{% block content %}
+<h2>Travel Tips</h2>
+<ul class="tips">
+    <li><strong>Pack light.</strong> One cabin bag is enough for most trips.</li>
+    <li><strong>Keep copies of documents.</strong> Save scans of your passport and bookings online.</li>
+    <li><strong>Learn a few local phrases.</strong> Greetings and "thank you" go a long way.</li>
+</ul>
+{% endblock %}

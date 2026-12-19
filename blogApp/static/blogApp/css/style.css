@@ -1,0 +1,46 @@
+a {
+    color: #0f6b6b;
+}
+
+.hero {
+    background: #e9d8b4;
+    padding: 1.5rem;
+    border-radius: 10px;
+}
+
+.hero h2 {
+    color: #0f6b6b;
+    margin-top: 0;
+}
+
+.cards {
+    display: flex;
+    gap: 1rem;
+}
+
+.card {
+    flex: 1;
+    background: #fffaf0;
+    border-left: 6px solid #0f6b6b;
+    padding: 1rem;
+    border-radius: 6px;
+}
+
+.card h3 {
+    margin-top: 0;
+    color: #0f6b6b;
+}
+
+.tips li {
+    background: #fffaf0;
+    border-left: 6px solid #d9b96e;
+    padding: 0.75rem 1rem;
+    margin-bottom: 0.75rem;
+    list-style: none;
+}
+
+@media (max-width: 700px) {
+    .cards {
+        flex-direction: column;
+    }
+}

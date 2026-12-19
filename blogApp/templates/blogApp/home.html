@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Home | Travel Blog{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'blogApp/css/style.css' %}">
+{% endblock %}
+
+{% block content %}
+<section class="hero">
+    <h2>Welcome to Wandering Pages</h2>
+    <p>A small travel blog about places worth the journey, the best time to visit them and the habits that make every trip easier.</p>
+    <p>Explore our <a href="{% url 'destinations' %}">destinations</a> or read a few <a href="{% url 'travel_tips' %}">travel tips</a>.</p>
+</section>
+{% endblock %}
